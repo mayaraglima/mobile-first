@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeDesign</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fonte moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="glass">
+    <nav class="navbar">
+        <h1 class="logo">CreativeDesign</h1>
+
+        <div class="menu-toggle">☰</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Início</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Design que impressiona</h1>
+        <p>Experiências visuais modernas e impactantes</p>
+
+        <a href="#portfolio" class="btn">Ver Projetos</a>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section class="gallery" id="portfolio">
+
+        <div class="project glass">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800" alt="Projeto 1">
+            <div class="overlay">
+                <h3>Landing Page</h3>
+                <p>Design moderno</p>
+            </div>
+        </div>
+
+        <div class="project glass">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800" alt="Projeto 2">
+            <div class="overlay">
+                <h3>App UI</h3>
+                <p>Interface elegante</p>
+            </div>
+        </div>
+
+        <div class="project glass">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800" alt="Projeto 3">
+            <div class="overlay">
+                <h3>Branding</h3>
+                <p>Identidade visual</p>
+            </div>
+        </div>
+
+        <div class="project glass">
+            <img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?w=800" alt="Projeto 4">
+            <div class="overlay">
+                <h3>UI Kit</h3>
+                <p>Sistema completo</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact">
+        <h2>Contato</h2>
+        <p>Email: contato@creativedesign.com</p>
+    </section>
+
+</main>
+
+<footer class="glass">
+    <p>© 2026 CreativeDesign</p>
+</footer>
+
+<!-- SCRIPT MENU -->
+<script>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+
+toggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>
